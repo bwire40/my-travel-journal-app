@@ -1,5 +1,13 @@
 # Getting Started with Create React App
 
+
+
+## Project metadata
+
+**About:** A travel-journal application built with React.  
+**Tech stack:** JavaScript, React  
+**Version:** `0.1.0` (`package.json`; manifest value, not a confirmed release)
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
